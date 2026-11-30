@@ -1,0 +1,15 @@
+{
+  "name": "ai-agent-research",
+  "description": "AI agent research tools",
+  "owner": {
+    "name": "saikarthickgit"
+  },
+  "plugins": [
+    {
+      "name": "paper-orchestra",
+      "source": "./paper-orchestra",
+      "description": "Draft a LaTeX research paper from an idea file and an experiment log using the PaperOrchestra multi-agent pipeline",
+      "category": "research"
+    }
+  ]
+}

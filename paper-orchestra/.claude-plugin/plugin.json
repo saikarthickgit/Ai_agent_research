@@ -1,0 +1,15 @@
+{
+  "name": "paper-orchestra",
+  "version": "0.1.0",
+  "description": "Draft a LaTeX research paper from an idea file and an experiment log using the PaperOrchestra multi-agent pipeline",
+  "author": {
+    "name": "Google Cloud AI Research (original code); packaged by saikarthickgit"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "research",
+    "latex",
+    "paper-writing",
+    "agents"
+  ]
+}
